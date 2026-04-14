@@ -64,8 +64,8 @@ def move_similar_recursive(source_path, output_path, threshold=5):
     print(f"Similar Images Moved: {moved_count}")
 
 # --- SETTINGS ---
-SOURCE = r'F:\from vishal PC\mobile photos\PHOTOS\college\vidya jyothi'
-DESTINATION = r'E:\projects and flies\sorted_similar_photos'
+SOURCE = r'YOUR SOURCE FILE'
+DESTINATION = r'YOUR DESTINATION FILE '
 
 if __name__ == "__main__":
     move_similar_recursive(SOURCE, DESTINATION, threshold=5)
